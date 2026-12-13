@@ -24,7 +24,7 @@ I'm a 4th-year Software Engineering student at Istanbul Nişantaşı University 
 A full-stack e-commerce application with an admin panel (CRUD), shopping cart and order management, built with Laravel, MySQL and Eloquent ORM.
 The backend (routes, controllers, models, database design and business logic) was written by me. The frontend (Blade/SCSS) is based on a ready-made template.
 
-### FinSight & BankPilot
+### [FinSight & BankPilot](https://github.com/saadi-chehd/FinSight)
 My graduation project, developed together with a teammate as two equal collaborators. It was built with AI-assisted tooling (Codex), and I'm actively studying every part of it to be able to explain and extend it.
 
 ## 🎯 Currently learning
@@ -39,7 +39,7 @@ My graduation project, developed together with a teammate as two equal collabora
 
 ## 📫 Connect with me
 - GitHub: [@tahailhan](https://github.com/tahailhan)
-- LinkedIn: www.linkedin.com/in/taha-ilhan
+- LinkedIn: [linkedin.com/in/taha-ilhan](https://www.linkedin.com/in/taha-ilhan)
 
 ---
 ⭐ Thanks for stopping by!
