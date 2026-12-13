@@ -12,6 +12,7 @@ I'm a 4th-year Software Engineering student at Istanbul Nişantaşı University 
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -25,7 +26,7 @@ A full-stack e-commerce application with an admin panel (CRUD), shopping cart an
 The backend (routes, controllers, models, database design and business logic) was written by me. The frontend (Blade/SCSS) is based on a ready-made template.
 
 ### [FinSight & BankPilot](https://github.com/saadi-chehd/FinSight)
-My graduation project, developed together with a teammate as two equal collaborators. It was built with AI-assisted tooling (Codex), and I'm actively studying every part of it to be able to explain and extend it.
+My graduation project, co-developed equally with a teammate. A financial intelligence and cash-flow forecasting platform built with **Java / Spring Boot**, **PostgreSQL**, **Python / FastAPI**, and **React** (deterministic cash-flow & scenario engine, conformal interval forecasting, and a human-in-the-loop analyst review workspace).
 
 ## 🎯 Currently learning
 - Java OOP principles and the collections framework
